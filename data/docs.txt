@@ -1,0 +1,15 @@
+A Kubernetes Pod is the smallest deployable unit and can hold one or more containers that share storage and network.
+A Deployment manages a ReplicaSet to keep a desired number of identical Pods running and handles rolling updates.
+A Service gives Pods a stable network identity and load-balances traffic across the matching Pods.
+A ConfigMap stores non-confidential configuration data as key-value pairs that Pods can consume as env vars or files.
+A Secret holds sensitive data such as passwords or API keys, base64-encoded, and should be RBAC-restricted.
+A Namespace provides a scope for names and lets you divide cluster resources between multiple teams or projects.
+The kube-scheduler assigns newly created Pods to nodes based on resource requests, affinity rules, and constraints.
+A readiness probe tells Kubernetes when a Pod is ready to accept traffic; a liveness probe restarts a stuck Pod.
+CrashLoopBackOff means a container keeps crashing and Kubernetes is waiting longer between restart attempts.
+A PersistentVolumeClaim requests durable storage that outlives a Pod, bound to a PersistentVolume by the cluster.
+Horizontal Pod Autoscaler adjusts the number of Pod replicas based on observed CPU, memory, or custom metrics.
+An Ingress manages external HTTP and HTTPS access to Services, providing routing rules and TLS termination.
+Taints on a node repel Pods unless the Pod has a matching toleration, controlling which workloads land where.
+A DaemonSet ensures a copy of a Pod runs on every node, commonly used for log collectors and monitoring agents.
+Resource requests reserve CPU and memory for a Pod; limits cap how much it can use before throttling or eviction.
